@@ -33,7 +33,7 @@
     "test:types": "tsc -p ./types/test/tsconfig.json"
   },
   "devDependencies": {
-    "@rspack/core": "2.3.2",
+    "@rspack/core": "2.3.4",
     "deepmerge": "^4.3.1",
     "javascript-stringify": "^2.1.0",
     "rstack": "^0.9.5",
@@ -47,5 +47,5 @@
       "optional": true
     }
   },
-  "packageManager": "pnpm@12.18.0"
+  "packageManager": "pnpm@12.23.0"
 }
